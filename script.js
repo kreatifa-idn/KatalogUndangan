@@ -1,4 +1,4 @@
-const API_URL = 'https://script.google.com/macros/s/AKfycby3gmoulbcO5jxbDtWEkf8SmfLC0ul8gfH39wVQgTGQFOmkzQEvnUbTf-gxjI41JZR_/exec';
+const API_URL = 'https://script.google.com/macros/s/AKfycbwZYet4R0pwoeBZMldEk3YBoxwlSOeFwldY8pCqmdu85CLHOuWIVKZgtJCosto_ubKC/exec';
 
 function escapeHtml(text) {
   return String(text || '')
