@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Katalog Undangan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="admin-wrap">
+    <div id="loginBox" class="panel">
+      <h2>Login Admin</h2>
+      <div class="field">
+        <label for="pinInput">PIN Rahasia</label>
+        <input id="pinInput" type="password" placeholder="Masukkan PIN admin">
+      </div>
+      <button id="loginBtn" class="btn" type="button">Masuk</button>
+    </div>
+
+    <div id="adminDashboard" style="display:none;">
+      <section class="panel">
+        <h2>Pengaturan Website</h2>
+        <div class="field">
+          <label for="setJudul">Judul Website</label>
+          <input id="setJudul" type="text">
+        </div>
+        <div class="field">
+          <label for="setDeskripsi">Deskripsi</label>
+          <textarea id="setDeskripsi" rows="3"></textarea>
+        </div>
+        <div class="field">
+          <label for="setBgColor">Warna Background</label>
+          <input id="setBgColor" type="color" value="#FAF6F0">
+        </div>
+        <button id="saveSettingsBtn" class="btn" type="button">Simpan Pengaturan</button>
+      </section>
+
+      <section class="panel">
+        <h2>Tambah / Edit Undangan</h2>
+        <form id="itemForm">
+          <input id="editId" type="hidden">
+          <input id="itemGambarUrl" type="hidden">
+          <div class="field">
+            <label for="itemKode">Kode Undangan</label>
+            <input id="itemKode" type="text" required placeholder="Contoh: UND-01">
+          </div>
+          <div class="field">
+            <label for="itemNama">Nama Undangan</label>
+            <input id="itemNama" type="text" required placeholder="Contoh: Rose Blush">
+          </div>
+          <div class="field">
+            <label for="itemKategori">Kategori</label>
+            <input id="itemKategori" type="text" required placeholder="Contoh: Floral Pastel">
+          </div>
+          <div class="field">
+            <label for="itemHarga">Harga</label>
+            <input id="itemHarga" type="text" required placeholder="Contoh: Rp 75.000">
+          </div>
+          <div class="field">
+            <label for="itemLink">Link Undangan Digital</label>
+            <input id="itemLink" type="url" required placeholder="https://...">
+          </div>
+          <div class="field">
+            <label for="itemImage">Upload Thumbnail</label>
+            <input id="itemImage" type="file" accept="image/*">
+          </div>
+          <div class="field">
+            <label><input id="itemTampil" type="checkbox" checked> Tampilkan di katalog publik</label>
+          </div>
+          <button class="btn" type="submit">Simpan Undangan</button>
+        </form>
+      </section>
+
+      <section class="panel">
+        <h2>Daftar Undangan</h2>
+        <div id="adminList"></div>
+      </section>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
